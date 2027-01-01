@@ -1,149 +1,200 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Modding and Community Work | Shea Turner</title>
-    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=VT323&display=swap" rel="stylesheet">
-    <link href="style.css" rel="stylesheet">
-</head>
-<body class="page-project">
+    {{ include:shared-head }}
+  </head>
+  <body class="page-project">
     <div class="wrapper">
-        <!-- NAV -->
-        <nav>
-            <span class="logo">SHEA://PORTFOLIO</span>
-            <a href="index.html#projects">← Back to Projects</a>
-        </nav>
+      {{ include:project-nav }}
 
-        <!-- PROJECT HEADER -->
-        <div class="project-header fade-in">
-            <h1>Modding and Community Work</h1>
-            <p class="subtitle">Over 220,000 Downloads &amp; Millions Viewed Worldwide</p>
-            <div class="tags">
-                <span class="tag">Mod Work</span>
-                <span class="tag">Community Work</span>
-                <span class="tag">Community Creation</span>
-                <span class="tag">Team Work</span>
-            </div>
+      <div class="project-header fade-in">
+        <h1>Modding and Community Work</h1>
+        <p class="subtitle">Over 220,000 Downloads &amp; Millions Viewed Worldwide</p>
+        <div class="tags">
+          <span class="tag">Mod Work</span>
+          <span class="tag">Community Work</span>
+          <span class="tag">Community Creation</span>
+          <span class="tag">Team Work</span>
+        </div>
+      </div>
+
+      <section>
+        <h2>DISCLAIMER</h2>
+        <div class="body-text">
+          <p>
+            The fan-made modifications I created for Dragon Ball Z: Kakarot are for personal skill
+            development purposes and to share with the modding community only.
+          </p>
+          <p>
+            Dragon Ball Z: Kakarot and all related characters, assets, and trademarks are the
+            property of Bandai Namco Entertainment, CyberConnect2, and their respective owners. No
+            ownership over any original game assets, characters, or intellectual property is
+            claimed. The mod itself was released free of charge and made freely available to anyone
+            who owns a legitimate copy of the game.
+          </p>
+        </div>
+        <br />
+
+        <div class="section-label">overview</div>
+        <h2>Overview</h2>
+        <div class="body-text">
+          <p>
+            I am the primary creator and maintainer of high-impact fan modifications for Dragon Ball
+            Z: Kakarot, operating under the handle
+            <a
+              href="https://www.nexusmods.com/profile/TheReckon5?gameId=3133"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              TheReckon5 </a
+            >. My work focuses on expanding the game’s transformation systems, skill sets, and
+            gameplay options through carefully designed, freely distributed content for all who have
+            the game on PC in their Steam library.
+            <br />
+            <br />
+            My profile has over 220,000 unique downloads and my flagship mod
+            <a
+              href="https://www.nexusmods.com/dragonballzkakarot/mods/270"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              "Limitless"
+            </a>
+            has been featured on multiple gaming channels and has been collectively viewed by
+            millions of people worldwide. My work has been praised for its quality, creativity, and
+            attention to detail, and I have received positive feedback from the community for my
+            contributions.
+          </p>
         </div>
 
-        <!-- OVERVIEW -->
+        <br />
+
+        <h2>Technical Approach</h2>
+        <div class="body-text">
+          <p>
+            I utilised
+            <a
+              href="https://github.com/atenfyr/uassetgui"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              UAssetGUI
+            </a>
+            to edit Unreal Engine uasset files and Kai Heilos' Asset Editor to package the modified
+            assets (both of these tools are free-to-use public modding tools). This involved
+            extracting relevant files, modifying internal data structures to create new entries,
+            establishing the necessary linkages to existing game systems, and integrating the
+            resulting content. Such content included: new skills, transformations, features, buffs
+            and progression beyond the base game.
+          </p>
+          <p>
+            Additionally, I put together a working team that allowed me to split the workload to
+            prioritise the programming sections from the artistic sections. The team members were
+            given tasks such as new icon creations to draw for new transformations.
+          </p>
+        </div>
+        <br />
+
+        <h2>Flagship Mod - Limitless</h2>
+        <div class="body-text">
+          <p>
+            My primary release, Limitless, is a comprehensive expansion pack that adds numerous
+            custom transformations, skills, combo strings, and supporting systems for multiple
+            playable characters (including variants of Ultra Instinct, Ultra Ego, Beast, Super
+            Saiyan 4, and related forms). The mod is also compatible with other mods such as
+            'VSMode,' which required mod author cooperation to achieve.
+          </p>
+
+          <p>
+            Limitless has received extensive coverage from YouTube creators, including channels such
+            as theMGamez, RikudouFox, and SLOplays. Collectively, these videos have accumulated
+            millions of views, contributing significantly to the mod’s visibility.
+            <a
+              href="https://www.youtube.com/watch?v=l1exs3O-I10&t=232s"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Click here to view a selected video covering a Limitless update I released.</a
+            >
+          </p>
+        </div>
+        <br />
+      </section>
+
+      <section>
         <section>
-            <h2>DISCLAIMER</h2>
-            <div class="body-text">
-                <p>
-                    The fan-made modifications I created for Dragon Ball Z: Kakarot are for personal skill development purposes and to share with the modding community only.
-                </p>
-                <p>
-                    Dragon Ball Z: Kakarot and all related characters, assets, and trademarks are the property of Bandai Namco Entertainment, CyberConnect2, and their respective owners.
-                    No ownership over any original game assets, characters, or intellectual property is claimed.
+          <div class="section-label">gallery</div>
+          <h2>Behind the Scenes and Examples</h2>
+          <p class="gallery-intro">
+            Below are some snippets of the process and art of making Limitless.
+          </p>
 
-                    The mod itself was released free of charge and made freely available to anyone who owns a legitimate copy of the game.
-                </p>
-            </div>
-            <br />
+          <div class="gallery">
+            <figure>
+              <div class="shot">
+                <a
+                  href="/src/assets/images/modding-uassetgui.png"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="shot"
+                >
+                  <img src="/src/assets/images/modding-uassetgui.png" alt="UAssetGUI" />
+                </a>
+              </div>
+              <figcaption>UAssetGUI - Skill Information.</figcaption>
+            </figure>
 
-            <div class="section-label">overview</div>
-            <h2>Overview</h2>
-            <div class="body-text">
-                <p>
-                    I am the primary creator and maintainer of high-impact fan modifications for Dragon Ball Z: Kakarot, operating under the handle <a href="https://www.nexusmods.com/profile/TheReckon5?gameId=3133" target="_blank">
-                        TheReckon5 </a>. My work focuses on expanding the game’s transformation systems,
-                    skill sets, and gameplay options through carefully designed, freely distributed content for all who have the game on PC in their Steam library.
-                    <br>
-                    <br>
-                    My profile has over 220,000 unique downloads and my flagship mod <a href="https://www.nexusmods.com/dragonballzkakarot/mods/270" target="_blank">
-                        "Limitless"
-                    </a> has been featured on multiple gaming channels and has been collectively viewed by millions of people worldwide.
-                    My work has been praised for its quality, creativity, and attention to detail, and I have received positive feedback from the community for my contributions.
-                </p>
-            </div>
+            <figure>
+              <div class="shot">
+                <a
+                  href="/src/assets/images/modding-new-transformations.png"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="shot"
+                >
+                  <img
+                    src="/src/assets/images/modding-new-transformations.png"
+                    alt="Custom Forms"
+                  />
+                </a>
+              </div>
+              <figcaption>New Transformations (In-Game Result).</figcaption>
+            </figure>
 
-            <br />
+            <figure>
+              <div class="shot">
+                <a
+                  href="/src/assets/images/modding-icon-sketch.png"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="shot"
+                >
+                  <img src="/src/assets/images/modding-icon-sketch.png" alt="Custom WIP art." />
+                </a>
+              </div>
+              <figcaption>Early New Icon Sketch.</figcaption>
+            </figure>
 
-            <h2>Technical Approach</h2>
-            <div class="body-text">
-                <p>
-                    I utilised <a href="https://github.com/atenfyr/uassetgui" target="_blank">
-                        UAssetGUI
-                    </a> to edit Unreal Engine uasset files and Kai Heilos' Asset Editor to package the modified assets (both of these tools are free-to-use public modding tools). This involved extracting relevant files,
-                    modifying internal data structures to create new entries, establishing the necessary linkages to existing game systems, and integrating the resulting content. Such content included: new skills, transformations,
-                    features, buffs and progression beyond the base game.
-                </p>
-                <p>
-                    Additionally, I put together a working team that allowed me to split the workload to prioritise the programming sections from the artistic sections. The team members were given tasks such as new
-                    icon creations to draw for new transformations.
-                </p>
-            </div>
-            <br />
-
-            <h2>Flagship Mod - Limitless</h2>
-            <div class="body-text">
-                <p>
-                    My primary release, Limitless, is a comprehensive expansion pack that adds numerous custom transformations, skills, combo strings, and supporting systems for multiple playable
-                    characters (including variants of Ultra Instinct, Ultra Ego, Beast, Super Saiyan 4, and related forms). The mod is also compatible with other mods such as 'VSMode,' which required mod author cooperation to achieve.
-                </p>
-
-                <p>
-                    Limitless has received extensive coverage from YouTube creators, including channels such as theMGamez, RikudouFox, and SLOplays.
-                    Collectively, these videos have accumulated millions of views, contributing significantly to the mod’s visibility. <a href="https://www.youtube.com/watch?v=l1exs3O-I10&t=232s" target="_blank">Click here to view a selected video covering a Limitless update I released.</a>
-                </p>
-            </div>
-            <br />
+            <figure>
+              <div class="shot">
+                <a
+                  href="/src/assets/images/modding-thumbnail.png"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="shot"
+                >
+                  <img src="/src/assets/images/modding-thumbnail.png" alt="Custom Mod Thumbnail." />
+                </a>
+              </div>
+              <figcaption>Mod Thumbnail.</figcaption>
+            </figure>
+          </div>
         </section>
+      </section>
 
-        <!-- GALLERY -->
-        <section>
-            <section>
-                <div class="section-label">gallery</div>
-                <h2>Behind the Scenes and Examples</h2>
-                <p class="gallery-intro">
-                    Below are some snippets of the process and art of making Limitless.
-                </p>
-
-                <div class="gallery">
-                    <figure>
-                        <div class="shot">
-                            <a href="screenshots/UAG.png" target="_blank" rel="noopener noreferrer" class="shot">
-                                <img src="screenshots/UAG.png" alt="UAssetGUI">
-                            </a>
-                        </div>
-                        <figcaption>UAssetGUI - Skill Information.</figcaption>
-                    </figure>
-
-                    <figure>
-                        <div class="shot">
-                            <a href="screenshots/SSBKE.png" target="_blank" rel="noopener noreferrer" class="shot">
-                                <img src="screenshots/SSBKE.png" alt="Custom Forms">
-                            </a>
-                        </div>
-                        <figcaption>New Transformations (In-Game Result).</figcaption>
-                    </figure>
-
-                    <figure>
-                        <div class="shot">
-                            <a href="screenshots/WIPART.png" target="_blank" rel="noopener noreferrer" class="shot">
-                                <img src="screenshots/WIPART.png" alt="Custom WIP art.">
-                            </a>
-                        </div>
-                        <figcaption>Early New Icon Sketch.</figcaption>
-                    </figure>
-
-                    <figure>
-                        <div class="shot">
-                            <a href="screenshots/CLT.png" target="_blank" rel="noopener noreferrer" class="shot">
-                                <img src="screenshots/CLT.png" alt="Custom Mod Thumbnail.">
-                            </a>
-                        </div>
-                        <figcaption>Mod Thumbnail.</figcaption>
-                    </figure>
-                </div>
-            </section>
-        </section>
-
-        <footer>
-            &copy; 2026 Shea Turner
-        </footer>
+      {{ include:site-footer }}
     </div>
-</body>
+  </body>
 </html>

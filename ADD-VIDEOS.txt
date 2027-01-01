@@ -1,0 +1,8 @@
+The three project videos are left out of this zip so it fits in chat.
+Copy them from your original project's movies/ folder, renamed like this:
+
+  movies/FBM.mp4  ->  src/assets/videos/first-blood.mp4
+  movies/F5M.mp4  ->  src/assets/videos/factor-5.mp4
+  movies/SCM.mp4  ->  src/assets/videos/soul-chamber.mp4
+
+(movies/AC.mp4 was unused and is no longer needed.)

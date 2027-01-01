@@ -1,467 +1,453 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Shea Turner | Games Programmer</title>
-    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=VT323&display=swap" rel="stylesheet">
-    <link href="style.css" rel="stylesheet">
-</head>
-<body class="page-home">
+    {{ include:shared-head }}
+  </head>
+  <body class="page-home">
     <div class="wrapper">
-        <!-- NAV -->
-        <nav>
-            <span class="logo">SHEA://PORTFOLIO</span>
-            <a href="#about">About</a>
-            <a href="#projects">Projects</a>
-            <a href="#cv">CV</a>
-            <a href="#contact">Contact</a>
-        </nav>
+      <nav>
+        <span class="logo">SHEA://PORTFOLIO</span>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#cv">CV</a>
+        <a href="#contact">Contact</a>
+      </nav>
 
-        <!-- HERO -->
-        <div class="hero">
-            <h1><u>Shea Turner</u><span class="cursor"></span></h1>
-            <h2><u>Games Programmer &amp; <span>Software Developer</span></u></h2>
-            <p class="tagline">
-                A current undergraduate from
-                <span>Northumbria University</span> with experience in <span>Unreal Engine</span>, <span>C++</span>, <span>React JavaScript</span> <span>Front and Backend development for websites</span>, <span>project management</span>,
-                <span>software development</span> and <span>client work</span>.
-                <br />
-                <br />
-                Looking for <span>gameplay programming</span> and <span>general software</span> roles across the <span>UK</span> and <span>Western Europe</span>.
-            </p>
-            <h3><u>Languages / Skills</u></h3>
-            <div class="badges">
-                <span class="badge">C++</span>
-                <span class="badge">UE Blueprint</span>
-                <span class="badge">Python</span>
-                <span class="badge">Assembly</span>
-                <span class="badge">Luau</span>
-                <span class="badge">HTML</span>
-                <span class="badge">React JavaScript</span>
-                <span class="badge">PSSL (Sony Shader Language)</span>
-            </div>
+      <div class="hero">
+        <h1><u>Shea Turner</u><span class="cursor"></span></h1>
+        <h2>
+          <u>Games Programmer &amp; <span>Software Developer</span></u>
+        </h2>
+        <p class="tagline">
+          A current undergraduate from
+          <span>Northumbria University</span> with experience in <span>Unreal Engine</span>,
+          <span>C++</span>,
+          <span>React JavaScript</span>
+          <span>Front and Backend development for websites</span>, <span>project management</span>,
+          <span>software development</span> and <span>client work</span>.
+          <br />
+          <br />
+          Looking for <span>gameplay programming</span> and <span>general software</span> roles
+          across the <span>UK</span> and <span>Western Europe</span>.
+        </p>
+        <h3><u>Languages / Skills</u></h3>
+        <div class="badges">
+          <span class="badge">C++</span>
+          <span class="badge">UE Blueprint</span>
+          <span class="badge">Python</span>
+          <span class="badge">Assembly</span>
+          <span class="badge">Luau</span>
+          <span class="badge">HTML</span>
+          <span class="badge">React JavaScript</span>
+          <span class="badge">Vite</span>
+          <span class="badge">PSSL (Sony Shader Language)</span>
         </div>
+      </div>
 
-        <!-- ABOUT -->
-        <section id="about">
-            <div class="section-label">section_01</div>
-            <h2>About Me</h2>
-            <div class="about-text">
+      <section id="about">
+        <div class="section-label">section_01</div>
+        <h2>About Me</h2>
+        <div class="about-text">
+          <p>
+            Programming is the first thing that comes to mind when I think about what is both fun
+            and important to me.
+            <br />
+            <br />
+            I got hooked the day a friend showed me raw code with a real problem and the logic he
+            built to solve it — and I knew immediately I wanted to make a career out of it. What
+            keeps me obsessed is the creative freedom! Every problem is yours to solve, every system
+            is yours to design, and every solution is yours to build.
+          </p>
+          <p>
+            Games computing is much more than people think! It is some of the hardest systems
+            engineering you can do! Managing memory, squeezing performance out of tight frame
+            budgets and optimising code to get the most performance possible. Those fundamentals
+            apply across computer science, especially in software development.
+          </p>
+        </div>
+      </section>
+
+      <section id="projects">
+        <div class="section-label">section_02</div>
+        <h2>Projects</h2>
+
+        <div class="projects">
+          <div class="project-card fade-in">
+            <div class="project-main">
+              <h3>An Un-tyne-ly Demise Escape Room</h3>
+              <p class="desc">
+                <strong>Project manager for a full, complete escape room experience</strong>
+                built by a team of 6. I was responsible for the project plan, team management,
+                technical implementation, and overall direction.
+              </p>
+              <div class="tags">
+                <span class="tag">Project Manager</span>
+                <span class="tag">Project Design</span>
+                <span class="tag">Design</span>
+                <span class="tag">Client Deliverable</span>
+                <span class="tag">Client Work</span>
+                <span class="tag">Team Work</span>
+              </div>
+            </div>
+
+            <div class="project-screenshot">
+              <img
+                src="/src/assets/images/escape-room-police-report.png"
+                alt="Un-tyne-ly Demise Screenshot"
+              />
+            </div>
+
+            <a href="project-un-tyneley-demise.html" class="expand-btn">
+              <span class="arrow">▶</span> View More
+            </a>
+          </div>
+
+          <div class="project-card fade-in">
+            <div class="project-main">
+              <h3>Modding and Community Work</h3>
+              <p class="desc">
+                <strong>Constructed custom mods</strong> for the Dragon Ball Z: Kakarot Community
+                with <strong>millions</strong> viewed via YouTube coverage collectively,
+                <strong>220,000</strong> downloads and a community server with over
+                <strong>2,000</strong> members.
+              </p>
+              <div class="tags">
+                <span class="tag">Mod Work</span>
+                <span class="tag">Community Work</span>
+                <span class="tag">Community Creation</span>
+                <span class="tag">Team Work</span>
+              </div>
+            </div>
+
+            <div class="project-screenshot">
+              <img src="/src/assets/images/modding-thumbnail.png" alt="Modding Screenshot" />
+            </div>
+
+            <a href="TRM.html" class="expand-btn"> <span class="arrow">▶</span> View More </a>
+          </div>
+
+          <div class="project-card fade-in">
+            <div class="project-main">
+              <h3>Factor-5</h3>
+              <p class="desc">
+                A 2D arcade space shooter built in C++ inspired by Galaga. Features escalating enemy
+                behaviour across difficulty tiers, a missile targeting system, power-ups, unique
+                bullet patterns, and an event-driven architecture handling collision, targeting, and
+                game state.
+              </p>
+              <div class="tags">
+                <span class="tag">Hornet Engine</span>
+                <span class="tag">C++</span>
+                <span class="tag">2D</span>
+                <span class="tag">Prototype</span>
+                <span class="tag">Project</span>
+              </div>
+            </div>
+
+            <div class="project-screenshot">
+              <img src="/src/assets/images/factor-5.png" alt="Factor-5 Screenshot" />
+            </div>
+
+            <button
+              type="button"
+              class="expand-btn"
+              aria-expanded="false"
+              aria-controls="project-details-1"
+            >
+              <span class="arrow">▶</span> Expand Project
+            </button>
+
+            <div id="project-details-1" class="project-expanded" inert>
+              <div class="project-expanded-inner">
                 <p>
-                    Programming is the first thing that comes to mind when I think about what is both fun and important to me.
-                    <br />
-                    <br />
-                    I got hooked the day a friend showed me raw code with a real problem and the logic he built to solve it — and 
-                    I knew immediately I wanted to make a career out of it. What keeps me obsessed is the creative freedom! Every problem is yours to solve, 
-                    every system is yours to design, and every solution is yours to build. 
+                  Enemy behaviour scales with the level. They start stationary, then introducing
+                  lateral movement, increasing velocity, new bullet patterns, and eventually fully
+                  free-roaming with randomised speed and locations.
+                  <br />
+                  <br />
+                  Pointer usage was central to the targeting systems enemy and player alike.
+                  Missiles track enemies by referencing object coordinates directly, keeping
+                  targeting responsive without unnecessary overhead. The biggest technical challenge
+                  was getting the missile system to fire cleanly without audio or tracking bugs,
+                  which required careful management of pointer and event usage.
+                  <br />
+                  <br />
+                  Built against a deadline as a university assessment, demonstrating clean pointer
+                  usage, object-oriented design, and playable game feel within a constrained scope.
+                  It scored 92% and was praised for its polish and technical implementation.
+                  <br />
+                  Below includes a small demo trailer I created. Skip to 0:20 for gameplay. Source
+                  code is available on request.
                 </p>
+
+                <div class="video-wrap">
+                  <video preload="none" src="/src/assets/videos/factor-5.mp4" controls></video>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card fade-in">
+            <div class="project-main">
+              <h3>First Blood</h3>
+              <p class="desc">
+                A 3D third-person horror mini game built in Unreal Engine 5, designed as a
+                standalone experience within a shared multiplayer meta game. Collect data points
+                against the clock while avoiding a proximity-triggered monster.
+              </p>
+              <div class="tags">
+                <span class="tag">Game Development</span>
+                <span class="tag">Unreal Engine</span>
+                <span class="tag">C++</span>
+                <span class="tag">3D</span>
+                <span class="tag">Prototype</span>
+                <span class="tag">Project</span>
+              </div>
+            </div>
+
+            <div class="project-screenshot">
+              <img src="/src/assets/images/first-blood.png" alt="FirstBlood Screenshot" />
+            </div>
+
+            <button
+              type="button"
+              class="expand-btn"
+              aria-expanded="false"
+              aria-controls="project-details-2"
+            >
+              <span class="arrow">▶</span> Expand Project
+            </button>
+
+            <div id="project-details-2" class="project-expanded" inert>
+              <div class="project-expanded-inner">
                 <p>
-                    Games computing is much more than people think! It is some of the hardest systems 
-                    engineering you can do! Managing memory, squeezing performance out of tight frame budgets and optimising code to get the most performance possible.
-                    Those fundamentals apply across computer science, especially in software development.
+                  First Blood is a 3D horror mini game within a meta game that seamlessly integrates
+                  with the larger experience it needed to be implemented in. The player must collect
+                  data points scattered across a dimly lit map whilst avoiding a proximity-triggered
+                  AI monster and navigating an interactable map within the time limit.
+                  <br />
+                  <br />
+                  The boss AI uses a proximity trigger. It is dormant until the player enters its
+                  range, then actively chases and deals damage. HP and stamina are tracked as real
+                  values with on-screen bars, feeding into the tension of deciding when to run and
+                  when to push for another data point.
+                  <br />
+                  <br />
+                  Everything was built from the ground up such as the map layout, AI behaviour, UI
+                  and game logic. Asset packs were used for models and textures however. A hidden
+                  secret mode rewards players who complete the run with a higher score, unlocking a
+                  red-tinted super success state for bonus points.
+                  <br />
+                  <br />
+                  The primary focus was on atmosphere and AI responsiveness. Below includes a small
+                  demo trailer I created. <br />
+                  Source code is available on request.
                 </p>
+                <div class="video-wrap">
+                  <video preload="none" src="/src/assets/videos/first-blood.mp4" controls></video>
+                </div>
+              </div>
             </div>
-        </section>
+          </div>
 
-        <!-- PROJECTS -->
-        <section id="projects">
-            <div class="section-label">section_02</div>
-            <h2>Projects</h2>
-
-            <div class="projects">
-                <!-- An Un-tyne-ly Demise Escape Room -->
-                <div class="project-card fade-in">
-                    <div class="project-main">
-                        <h3>An Un-tyne-ly Demise Escape Room</h3>
-                        <p class="desc">
-                            <strong>Project manager for a full, complete escape room experience</strong> built by a team of 6. I was responsible for the project plan, team management, technical implementation, and overall direction.
-                        </p>
-                        <div class="tags">
-                            <span class="tag">Project Manager</span>
-                            <span class="tag">Project Design</span>
-                            <span class="tag">Design</span>
-                            <span class="tag">Client Deliverable</span>
-                            <span class="tag">Client Work</span>
-                            <span class="tag">Team Work</span>
-                        </div>
-                    </div>
-
-                    <div class="project-screenshot">
-                        <img src="screenshots/.png" alt="Un-tyne-ly Demise Screenshot">
-                    </div>
-
-                    <a href="project-un-tyneley-demise.html" class="expand-btn">
-                        <span class="arrow">▶</span> View More
-                    </a>
-                </div>
-
-                <!-- Reckon Modding -->
-                <div class="project-card fade-in">
-                    <div class="project-main">
-                        <h3>Modding and Community Work</h3>
-                        <p class="desc">
-                            <strong>Constructed custom mods</strong> for the Dragon Ball Z: Kakarot Community with <strong>millions</strong> viewed via YouTube coverage collectively, <strong>220,000</strong> downloads and a community server with over <strong>2,000</strong> members.
-                        </p>
-                        <div class="tags">
-                            <span class="tag">Mod Work</span>
-                            <span class="tag">Community Work</span>
-                            <span class="tag">Community Creation</span>
-                            <span class="tag">Team Work</span>
-                        </div>
-                    </div>
-
-                    <div class="project-screenshot">
-                        <img src="screenshots/CLT.png" alt="Modding Screenshot">
-                    </div>
-
-                    <a href="TRM.html" class="expand-btn">
-                        <span class="arrow">▶</span> View More
-                    </a>
-                </div>
-
-                <!-- PROJECT 1 Factor-5 -->
-                <div class="project-card fade-in">
-                    <div class="project-main">
-                        <h3>Factor-5</h3>
-                        <p class="desc">
-                            A 2D arcade space shooter built in C++ inspired by Galaga.
-                            Features escalating enemy behaviour across difficulty tiers, a missile targeting system,
-                            power-ups, unique bullet patterns, and an event-driven architecture handling collision, targeting, and game state.
-                        </p>
-                        <div class="tags">
-                            <span class="tag">Hornet Engine</span>
-                            <span class="tag">C++</span>
-                            <span class="tag">2D</span>
-                            <span class="tag">Prototype</span>
-                            <span class="tag">Project</span>
-                        </div>
-                    </div>
-
-                    <!--Screenshot-->
-                    <div class="project-screenshot">
-                        <img src="screenshots/F5SS.png" alt="Factor-5 Screenshot">
-                    </div>
-
-                    <button class="expand-btn" onclick="toggleExpand(this)">
-                        <span class="arrow">▶</span> Expand Project
-                    </button>
-
-                    <div class="project-expanded">
-                        <div class="project-expanded-inner">
-                            <p>
-                                Enemy behaviour scales with the level. They start stationary, then introducing lateral movement, increasing velocity, new bullet patterns,
-                                and eventually fully free-roaming with randomised speed and locations.
-                                <br />
-                                <br />
-                                Pointer usage was central to the targeting systems enemy and player alike. Missiles track enemies by referencing object coordinates
-                                directly, keeping targeting responsive without unnecessary overhead. The biggest technical challenge was getting the
-                                missile system to fire cleanly without audio or tracking bugs,
-                                which required careful management of pointer and event usage.
-                                <br />
-                                <br />
-                                Built against a deadline as a university assessment, demonstrating clean pointer usage,
-                                object-oriented design, and playable game feel within a constrained scope. It scored 92% and was praised for its polish and technical implementation.
-                                <br />
-                                Below includes a small demo trailer I created. Skip to 0:20 for gameplay. Source code is available on request.
-                            </p>
-                            <!--Video-->
-                            <div class="video-wrap">
-                                <video src="movies/F5M.mp4" controls></video>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project Survive Not Done Yet-->
-                <!--
-                <div class="project-card fade-in">
-                    <div class="project-main">
-                        <h3>Project Survive</h3>
-                        <p class="desc">
-                            A fast paced first person roguelike shooter made in Unreal Engine 5. Players must survive waves of enemies whilst collecting power ups and upgrades to reach the final boss.
-                        </p>
-                        <div class="tags">
-                            <span class="tag">Game Development</span>
-                            <span class="tag">Unreal Engine</span>
-                            <span class="tag">C++</span>
-                            <span class="tag">3D</span>
-                            <span class="tag">Prototype</span>
-                        </div>
-                    </div>
-
-                    <div class="project-screenshot">
-                        <img src="" alt="">
-                    </div>
-
-                    <button class="expand-btn" onclick="toggleExpand(this)">
-                        <span class="arrow">▶</span> View More
-                    </button>
-
-                    <div class="project-expanded">
-                        <div class="project-expanded-inner">
-                            <p>
-                                This project challenged and strengthened my technical and problem solving skills by adding a multitude of features to a first person roguelike shooter prototype.
-                                <br />
-                                <br />
-                                This was a solo project to strengthen my Unreal Engine and C++ skills and deepen my understanding of good
-                                programming practices in game development. Despite facing many challenges, I came away with a solid grasp of
-                                proper casting usage and when to apply it, state machines for weapon systems, event-driven architecture,
-                                effective debugging strategies, and the practical limitations of Unreal Engine.
-                                <br />
-                                <br />
-                                In this prototype, I created:
-                                <br />
-                                -Player Health System and Movement (E.g. Dash ability).
-                                <br />
-                                -Camera Head Bobbing and strafing.
-                                <br />
-                                -Level Designs and construction.
-                                <br />
-                                -Enemies with AI, Health, Stats and waves.
-                                <br />
-                                -Power Ups / Upgrade System.
-                                <br />
-                                -Unique Weapons with Unique Abilities (E.g. Damage over time effects).
-                                <br />
-                                <br />
-                                This project was a great learning experience and I am proud of the progress I made. <br />Source code is available on request.
-                            </p>
-                            <div class="video-wrap">
-                                <video src="movies/.mp4" controls></video>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                -->
-                <!-- FirstBlood -->
-                <div class="project-card fade-in">
-                    <div class="project-main">
-                        <h3>First Blood</h3>
-                        <p class="desc">
-                            A 3D third-person horror mini game built in Unreal Engine 5,
-                            designed as a standalone experience within a shared multiplayer meta game.
-                            Collect data points against the clock while avoiding a proximity-triggered monster.
-                        </p>
-                        <div class="tags">
-                            <span class="tag">Game Development</span>
-                            <span class="tag">Unreal Engine</span>
-                            <span class="tag">C++</span>
-                            <span class="tag">3D</span>
-                            <span class="tag">Prototype</span>
-                            <span class="tag">Project</span>
-                        </div>
-                    </div>
-
-                    <div class="project-screenshot">
-                        <img src="screenshots/FBSS.png" alt="FirstBlood Screenshot">
-                    </div>
-
-                    <button class="expand-btn" onclick="toggleExpand(this)">
-                        <span class="arrow">▶</span> Expand Project
-                    </button>
-
-                    <div class="project-expanded">
-                        <div class="project-expanded-inner">
-                            <p>
-                                First Blood is a 3D horror mini game within a meta game that seamlessly integrates with the larger experience it needed to be implemented in.
-                                The player must collect data points scattered across a dimly lit map whilst avoiding a proximity-triggered AI monster and navigating an interactable map within the time limit.
-                                <br />
-                                <br />
-                                The boss AI uses a proximity trigger. It is dormant until the player enters its range, then actively chases and deals damage.
-                                HP and stamina are tracked as real values with on-screen bars, feeding into the tension of deciding when to run and when to push for another data point.
-                                <br />
-                                <br />
-                                Everything was built from the ground up such as the map layout, AI behaviour, UI and game logic. Asset packs were used for models and textures however.
-                                A hidden secret mode rewards players who complete the run with a higher score, unlocking a red-tinted super success state for bonus points.
-                                <br />
-                                <br />
-                                The primary focus was on atmosphere and AI responsiveness. Below includes a small demo trailer I created. <br /> Source code is available on request.
-                            </p>
-                            <div class="video-wrap">
-                                <video src="movies/FBM.mp4" controls></video>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Soul Chamber -->
-                <div class="project-card fade-in">
-                    <div class="project-main">
-                        <h3>Soul Chamber</h3>
-                        <p class="desc">
-                            A Roblox horror survival prototype built in Luau. Players evade roaming monsters across a custom built map,
-                            with sprint, flashlight and health mechanics, a points system, and a full menu screen.
-                        </p>
-                        <div class="tags">
-                            <span class="tag">Game Development</span>
-                            <span class="tag">Roblox Engine</span>
-                            <span class="tag">Luau</span>
-                            <span class="tag">3D</span>
-                            <span class="tag">Demo</span>
-                        </div>
-                    </div>
-
-                    <div class="project-screenshot">
-                        <img src="screenshots/SCSS.png" alt="Soul Chamber Screenshot">
-                    </div>
-
-                    <button class="expand-btn" onclick="toggleExpand(this)">
-                        <span class="arrow">▶</span> Expand Project
-                    </button>
-
-                    <div class="project-expanded">
-                        <div class="project-expanded-inner">
-                            <p>
-                                Built as a solo prototype with planned basic multiplayer, this project was a test of my ability to create a horror survival experience within Roblox Studio and its Luau language.
-                                <br />
-                                <br />
-                                I analysed existing Roblox horror games to understand what made them effective, then built a custom map with a focus on lighting, sound design, and player movement with
-                                core mechanics e.g. sprinting.
-                                Animation work was also explored and altered to further enhance the player and monster's design and movements.
-                                <br />
-                                <br />
-                                I took an existing AI implementation, analysed how it worked, modified its behaviour and integrated it into my own gameplay systems to create
-                                the monsters that chase the player to fit the game's pacing and horror tone whilst tuning chase logic and responsiveness.
-                                <br />
-                                <br />
-                                A full menu screen was also added with a point system to create a sense of progression that rewarded players for long survival times. This tested my
-                                ability to manage player data. Multiplayer was intended however,
-                                due to Roblox's ID requirements it could not go further. <br /> Source code is available on request.
-                            </p>
-                            <div class="video-wrap">
-                                <video src="movies/SCM.mp4" controls></video>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!--Add more when you can-->
+          <div class="project-card fade-in">
+            <div class="project-main">
+              <h3>Soul Chamber</h3>
+              <p class="desc">
+                A Roblox horror survival prototype built in Luau. Players evade roaming monsters
+                across a custom built map, with sprint, flashlight and health mechanics, a points
+                system, and a full menu screen.
+              </p>
+              <div class="tags">
+                <span class="tag">Game Development</span>
+                <span class="tag">Roblox Engine</span>
+                <span class="tag">Luau</span>
+                <span class="tag">3D</span>
+                <span class="tag">Demo</span>
+              </div>
             </div>
-        </section>
 
-        <!-- SIDE PROJECTS -->
-        <section id="projects">
-            <div class="section-label">section_02.5</div>
-            <h2>Additional Projects</h2>
-            <p>Other projects I have completed. <br />Source code is available on request.</p>
-            <div class="projects-grid">
-                <!-- MINI PROJECT: duplicate this block for each extra project -->
-                <div class="mini-card fade-in">
-                    <div class="mini-thumb">
-                        <img src="screenshots/ACSS.png" alt="Assembly Calculator Screenshot showing functionality.">
-                    </div>
-                    <div class="mini-info">
-                        <h4>Assembly Calculator</h4>
-                        <p> A low-level assembly calculator that has basic addition and subtraction abilities with error handling and a quit function.</p>
-                        <div class="mini-tags">
-                            <span class="tag">Assembly Code</span>
-                            <span class="tag">Low-Level</span>
-                            <span class="tag">Memory Management</span>
-                            <span class="tag">CPU Architecture</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="mini-card fade-in">
-                    <div class="mini-thumb">
-                        <img src="screenshots/DBSS.png" alt="Project screenshot">
-                    </div>
-                    <div class="mini-info">
-                        <h4>Discord Bot</h4>
-                        <p>A Discord bot that would function as a personal timetable keeper with extra features. (Due to circumstances, the bot was taken down after the academic year, so a live demo isn't available.) </p>
-                        <div class="mini-tags">
-                            <span class="tag">Python</span>
-                            <span class="tag">Bot Development</span>
-                            <span class="tag">Command Handling</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="mini-card fade-in">
-                    <div class="mini-thumb">
-                        <img src="screenshots/mini-placeholder-3.png" alt="Project screenshot">
-                    </div>
-                    <div class="mini-info">
-                        <h4>File Reader</h4>
-                        <p>A config-driven level loader for the Hornet engine. It parses a CSV file and dynamically spawns the player, enemies, pickups, and background based on that data, so designers can edit levels without touching the C++ code.</p>
-                        <div class="mini-tags">
-                            <span class="tag">C++</span>
-                            <span class="tag">File Read and Parse</span>
-                            <span class="tag">Game Engine Programming</span>
-                            <span class="tag">Memory Management</span>
-                            <span class="tag">Custom Engine (Hornet)</span>
-                            <span class="tag">Tooling / Pipeline Development</span>
-                        </div>
-                    </div>
-                </div>
+            <div class="project-screenshot">
+              <img src="/src/assets/images/soul-chamber.png" alt="Soul Chamber Screenshot" />
             </div>
-        </section>
 
-        <!-- CV -->
-        <section id="cv">
-            <div class="section-label">section_03</div>
-            <h2>CV</h2>
-            <div class="cv-block">
-                <div class="cv-viewer">
-                    <object data="CV/SheaTurnerCV.pdf" type="application/pdf">
-                        <p class="cv-fallback">
-                            Your browser can't display the PDF inline.
-                            <a href="CV/SheaTurnerCV.pdf" target="_blank">Open it in a new tab instead.</a>
-                        </p>
-                    </object>
+            <button
+              type="button"
+              class="expand-btn"
+              aria-expanded="false"
+              aria-controls="project-details-3"
+            >
+              <span class="arrow">▶</span> Expand Project
+            </button>
+
+            <div id="project-details-3" class="project-expanded" inert>
+              <div class="project-expanded-inner">
+                <p>
+                  Built as a solo prototype with planned basic multiplayer, this project was a test
+                  of my ability to create a horror survival experience within Roblox Studio and its
+                  Luau language.
+                  <br />
+                  <br />
+                  I analysed existing Roblox horror games to understand what made them effective,
+                  then built a custom map with a focus on lighting, sound design, and player
+                  movement with core mechanics e.g. sprinting. Animation work was also explored and
+                  altered to further enhance the player and monster's design and movements.
+                  <br />
+                  <br />
+                  I took an existing AI implementation, analysed how it worked, modified its
+                  behaviour and integrated it into my own gameplay systems to create the monsters
+                  that chase the player to fit the game's pacing and horror tone whilst tuning chase
+                  logic and responsiveness.
+                  <br />
+                  <br />
+                  A full menu screen was also added with a point system to create a sense of
+                  progression that rewarded players for long survival times. This tested my ability
+                  to manage player data. Multiplayer was intended however, due to Roblox's ID
+                  requirements it could not go further. <br />
+                  Source code is available on request.
+                </p>
+                <div class="video-wrap">
+                  <video preload="none" src="/src/assets/videos/soul-chamber.mp4" controls></video>
                 </div>
-
-                <a class="cv-btn" href="CV/SheaTurnerCV.pdf" target="_blank">
-                    ↗ Open Full Size
-                </a>
+              </div>
             </div>
-        </section>
+          </div>
+        </div>
+      </section>
 
-        <!-- CONTACT -->
-        <section id="contact">
-            <div class="section-label">section_04</div>
-            <h2>Contact</h2>
-            <p class="contact-intro">
-                Open to opportunities — feel free to reach out!
-                <br />
-                Want to review my code? To protect my work, my repositories are kept private. If you are a recruiter or hiring manager, please reach out
-            </p>
-            <div class="contact-links">
-                <div class="contact-row">
-                    <span class="label">Email:</span>
-                    <a href="mailto:sheaturner21@gmail.com">sheaturner21@gmail.com</a>
-                </div>
-                <div class="contact-row">
-                    <span class="label">GitHub:</span>
-                    <a href="https://github.com/Scar-Diama" target="_blank">github.com/Scar-Diama</a>
-                </div>
-                <div class="contact-row">
-                    <span class="label">LinkedIn:</span>
-                    <a href="https://www.linkedin.com/in/shea-turner-542a722b1/" target="_blank">linkedin.com/in/shea-turner</a>
-                </div>
+      <section id="additional-projects">
+        <div class="section-label">section_02.5</div>
+        <h2>Additional Projects</h2>
+        <p>Other projects I have completed. <br />Source code is available on request.</p>
+        <div class="projects-grid">
+          <div class="mini-card fade-in">
+            <div class="mini-thumb">
+              <img
+                src="/src/assets/images/assembly-calculator.png"
+                alt="Assembly Calculator Screenshot showing functionality."
+              />
             </div>
-        </section>
+            <div class="mini-info">
+              <h4>Assembly Calculator</h4>
+              <p>
+                A low-level assembly calculator that has basic addition and subtraction abilities
+                with error handling and a quit function.
+              </p>
+              <div class="mini-tags">
+                <span class="tag">Assembly Code</span>
+                <span class="tag">Low-Level</span>
+                <span class="tag">Memory Management</span>
+                <span class="tag">CPU Architecture</span>
+              </div>
+            </div>
+          </div>
 
-        <footer>
-            &copy; 2026 Shea Turner
-        </footer>
+          <div class="mini-card fade-in">
+            <div class="mini-thumb">
+              <img src="/src/assets/images/discord-bot.png" alt="Project screenshot" />
+            </div>
+            <div class="mini-info">
+              <h4>Discord Bot</h4>
+              <p>
+                A Discord bot that would function as a personal timetable keeper with extra
+                features. (Due to circumstances, the bot was taken down after the academic year, so
+                a live demo isn't available.)
+              </p>
+              <div class="mini-tags">
+                <span class="tag">Python</span>
+                <span class="tag">Bot Development</span>
+                <span class="tag">Command Handling</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="mini-card fade-in">
+            <div class="mini-thumb" role="img" aria-label="Project screenshot"></div>
+            <div class="mini-info">
+              <h4>File Reader</h4>
+              <p>
+                A config-driven level loader for the Hornet engine. It parses a CSV file and
+                dynamically spawns the player, enemies, pickups, and background based on that data,
+                so designers can edit levels without touching the C++ code.
+              </p>
+              <div class="mini-tags">
+                <span class="tag">C++</span>
+                <span class="tag">File Read and Parse</span>
+                <span class="tag">Game Engine Programming</span>
+                <span class="tag">Memory Management</span>
+                <span class="tag">Custom Engine (Hornet)</span>
+                <span class="tag">Tooling / Pipeline Development</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="cv">
+        <div class="section-label">section_03</div>
+        <h2>CV</h2>
+        <div class="cv-block">
+          <div class="cv-viewer">
+            <object data="/src/assets/documents/SheaTurnerCV.pdf" type="application/pdf">
+              <p class="cv-fallback">
+                Your browser can't display the PDF inline.
+                <a
+                  href="/src/assets/documents/SheaTurnerCV.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Open it in a new tab instead.</a
+                >
+              </p>
+            </object>
+          </div>
+
+          <a
+            class="cv-btn"
+            href="/src/assets/documents/SheaTurnerCV.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            ↗ Open Full Size
+          </a>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="section-label">section_04</div>
+        <h2>Contact</h2>
+        <p class="contact-intro">
+          Open to opportunities — feel free to reach out!
+          <br />
+          Want to review my code? To protect my work, my repositories are kept private. If you are a
+          recruiter or hiring manager, please reach out
+        </p>
+        <div class="contact-links">
+          <div class="contact-row">
+            <span class="label">Email:</span>
+            <a href="mailto:sheaturner21@gmail.com">sheaturner21@gmail.com</a>
+          </div>
+          <div class="contact-row">
+            <span class="label">GitHub:</span>
+            <a href="https://github.com/Scar-Diama" target="_blank" rel="noopener noreferrer"
+              >github.com/Scar-Diama</a
+            >
+          </div>
+          <div class="contact-row">
+            <span class="label">LinkedIn:</span>
+            <a
+              href="https://www.linkedin.com/in/shea-turner-542a722b1/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >linkedin.com/in/shea-turner</a
+            >
+          </div>
+        </div>
+      </section>
+
+      {{ include:site-footer }}
     </div>
-
-    <script>
-        function toggleExpand(btn) {
-            const card = btn.closest('.project-card');
-            const expanded = card.querySelector('.project-expanded');
-            const isOpen = expanded.classList.contains('open');
-
-            expanded.classList.toggle('open', !isOpen);
-            btn.classList.toggle('open', !isOpen);
-            btn.childNodes.forEach(n => {
-                if (n.nodeType === 3 && n.textContent.trim()) {
-                    n.textContent = isOpen ? ' View More' : ' Show Less';
-                }
-            });
-        }
-    </script>
-</body>
+  </body>
 </html>

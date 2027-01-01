@@ -1,1 +1,10 @@
+node_modules/
+dist/
 .vs/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+!.env.example
