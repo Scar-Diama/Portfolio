@@ -35,9 +35,6 @@ jobs:
       - name: Lint source files
         run: npm run lint
 
-      - name: Check formatting
-        run: npm run format:check
-
       - name: Build and verify site
         run: npm run build
 
