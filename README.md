@@ -11,5 +11,8 @@ HTML, CSS and JavaScript, bundled with [Vite](https://vite.dev/) and deployed to
 ## Running locally
 
 Open a terminal in the project folder and type these commands:
+
+```bash
 npm install
 npm run dev
+```
